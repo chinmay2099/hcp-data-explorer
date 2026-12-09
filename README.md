@@ -1,4 +1,5 @@
 # HCP Data Explorer
+https://docs.google.com/document/d/1-kAUfyiog-8KpNHhNmTVuym5dhaURZvXCBhzowixoek/edit?usp=drivesdk
 
 A React + TypeScript application for exploring 50,000 healthcare provider records with interactive features like grouping, filtering, sorting, editing, and multi-tenant theming.
 
